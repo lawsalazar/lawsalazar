@@ -1,8 +1,8 @@
 # Hi, I'm Lawrence! 👋
 
-**Site Reliability Engineer & Licensed Electronics Engineer** based in Manila, PH.
+I'm an **Electronics Engineer** who transitioned into **Site Reliability Engineering**. Currently based in Manila, PH. 
 
-I specialize in building resilient cloud architectures, automating systems operations, and optimizing production observability.
+I love solving complex infrastructure challenges and building resilient systems.
 
 ---
 
